@@ -11,7 +11,7 @@
 
 ###code in C++
 
-```
+```cpp
 #include <stdio.h>
 #include <string.h>
 #include <map>
@@ -156,7 +156,8 @@ int main() {
 3. 执行时间和第20名相同，`0.013`，考虑优化下
 
 ###改进
-```
+
+```cpp
 #include <stdio.h>
 #include <string.h>
 #include <map>

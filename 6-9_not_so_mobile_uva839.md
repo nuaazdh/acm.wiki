@@ -24,7 +24,7 @@ YES
 
 ### code in C++
 
-```
+```cpp
 #include <stdio.h>
 
 int is_balance = 1;

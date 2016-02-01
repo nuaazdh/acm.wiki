@@ -29,7 +29,8 @@ There are 384 black pixels.
 合并以后，还得递归求解合并以后的黑色像素点数目，开始的权重认为是 32x32，后面每次遇到一层的p， 权值都变为原来四分之一。
 
 ###code in C++
-```
+
+```cpp
 #include <stdio.h>
 #include <string.h>
 

@@ -7,7 +7,8 @@
 FBT可以用数组来表示，那么最直接的想法就是模拟这个过程。
 
 ###code in C++
-```
+
+```cpp
 #include <iostream>
 
 char btree[(1 << 20)];

@@ -29,7 +29,7 @@
 
 ###code in C++
 
-```
+```cpp
 #include <iostream>
 #include <vector>
 #include <sstream>

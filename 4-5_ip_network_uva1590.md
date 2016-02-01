@@ -21,9 +21,10 @@
 ###分析
 两种方法，一个IP分四个段，一是从 n 个IP地址的第 1 段开始比较，如果都相同，则掩码第一个段为255，一直比较下去直到第一个不是255的段出现，比较结束。
 而是第一个与第二个求最小子网IP地址，然后再与第三个比较，这样每次比较两个。
-###code
 
-```
+###code in C
+
+```c
 #define MAX_SIZE 1010
 
 int all[MAX_SIZE][4];
@@ -114,8 +115,9 @@ int main()
 ###改进
  使用 int 存 IP地址
 
-###code
-```
+###code in C
+
+```c
 #define MAX_SIZE 1010
 
 unsigned int ip_list[MAX_SIZE];

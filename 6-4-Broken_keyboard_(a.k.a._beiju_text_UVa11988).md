@@ -27,8 +27,10 @@ a [ b c d [e ]
 要移动位置，看来不行，只能靠list 了。 但是要多个链表指针，表示当前应该插入的位置，头位置。
 
 想到倒序扫描输出，即从末尾开始扫描，默认的 end_pos 在行末， 遇到 第一个 [ ，记下为位置 home_pos， 先输出 home_pos 到 end_pos 段的字符，然后调整两个位置；
-###code
-```
+
+###code in C++
+
+```cpp
 #include <iostream>
 
 int main() {
@@ -68,9 +70,9 @@ int main() {
 
 可能想到链表就想到指针，其实不然。我们可以用数组实现链表，对字符数组 s[1,2,…n]，我们可以用 next[i] 表示s[i] 右侧的字符，即相当于 s[i]->next，只不过 next[i] 仍是一个 1~n 之间的整数，记录着下一个字符的下表而已。
 
-###code
-```
+###code in C
 
+```c
 #include <string.h>
 
 #define MAX_LEN 100010

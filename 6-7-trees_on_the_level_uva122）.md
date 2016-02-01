@@ -33,7 +33,8 @@ struct TreeNode {
 
 
 ###code in C++
-```
+
+```cpp
 #include <iostream>
 #include <vector>
 
